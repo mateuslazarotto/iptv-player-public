@@ -1,8 +1,8 @@
 {
   "tv": {
-    "versionCode": 182,
-    "versionName": "0.1.18",
-    "apk": "tv/iptv-player-tv-0.1.18.apk",
-    "sha256": "47f4d99d0f9e14ec6e4c177f0d60b57b06d4cc0c266e9c0eb83c550979adee10"
+    "versionCode": 202,
+    "versionName": "0.1.20",
+    "apk": "tv/iptv-player-tv-0.1.20.apk",
+    "sha256": "9b66001996ece3e1f22848e0284aa1b71b0320921ba2ae5572e768df2b81afb6"
   }
 }
